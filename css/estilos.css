@@ -1,0 +1,99 @@
+.contenedor{
+  background: black;
+  width: 80%;
+  margin: auto;
+}
+header{
+  height:400;
+  background-image: url("../img/top.webp");
+  background-position: center;
+  background-size: cover;
+}
+main{
+  background: white;
+  padding: 10px 20px;
+}
+main .foto{
+  width: 150px;
+  height: 150px;
+  background-color: black;
+  border-radius:50%;
+  margin: -90px 0 20px 0;
+  border: 12px solid black;
+}
+main .foto img{
+  widht: 100%;
+  border-radius:50%;
+}
+footer{
+  background:teal ;
+  text-align: center;
+  padding: 25px;
+  color: #ffffff;
+}
+/*estilo general*/
+body{
+	margin:0;
+	font-family: arial,helmetica, sans-serif;
+	background-color: white;
+	
+}
+/*menu*/
+nav{
+	background-color: #333;
+	padding:15px;
+	text-align:center;
+}
+/*enlaces*/
+nav a{
+	color: white;
+	text-decoration:none;
+	margin:20px;
+	font-size:18;
+	padding:10px 15px;
+}
+/* efecto al pasar el mouse*/
+nav a:hover{
+	background-color: #555;
+	border-radius:5px;
+}
+
+.uno{
+	color:#FFE25E;
+}
+.dos{
+	color:#B5AAA8;
+}
+.tres{
+	color:#7D4F2F;
+}
+.tadej{
+    background: #47622a;
+    width: 50%;
+    margin: 20px 150px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.jonas{
+	background: #47622a;
+    width: 50%;
+    margin: 20px 150px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.isaac{
+	background: #47622a;
+    width: 50%;
+    margin: 20px 150px;
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+.seis{
+	border: 5px dashed blue;
+}
+.siete{
+	border: 5px dashed blue;
+}
+.ocho{
+	border: 5px dashed blue;
+}
